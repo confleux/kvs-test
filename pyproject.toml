@@ -1,0 +1,28 @@
+[project]
+name = "itp-extract"
+version = "0.1.0"
+description = "Extract equipment and characteristics from scanned ITP documentation"
+readme = "README.md"
+authors = [
+    { name = "Andrei Krivenko", email = "confleux@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "opencv-python-headless>=5.1.0.95",
+    "paddleocr==3.8.0",
+    "paddlepaddle==3.2.2",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.2",
+    "rapidfuzz>=3.14.7",
+    "setuptools>=84.2.1",
+]
+
+[project.scripts]
+itp-extract = "itp_extract.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"

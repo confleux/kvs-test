@@ -1,0 +1,11 @@
+# Optional source document map: PDF page -> sheet/table id.
+# This is traceability data only; it does not affect system/category logic.
+pages:
+  26: TM2.CO-sheet6
+  27: TM2.CO-sheet2
+  28: TM2.CO-sheet3
+  29: TM2.CO-sheet4
+  30: TM2.CO-sheet5
+  31: TM2.CO-sheet6-materials
+  60: ATM1.C-sheet1
+  61: ATM1.C-sheet2
