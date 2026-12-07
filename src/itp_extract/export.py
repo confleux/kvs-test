@@ -55,6 +55,7 @@ def write_light_json(result: ExtractionResult, path: Path) -> Path:
             "manufacturer": item.manufacturer
             or item.characteristics_raw.get("Поставщик")
             or None,
+            "model": item.model,
             "quantity": item.quantity,
             "unit": item.unit,
             "characteristics": _light_characteristics(item),

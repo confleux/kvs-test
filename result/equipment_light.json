@@ -2,6 +2,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -16,6 +17,7 @@
   {
     "name": "Магнитный шламоотделитель",
     "manufacturer": "ПортлИФ Арм СПб",
+    "model": "WPFS-450/125",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -27,6 +29,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -41,6 +44,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -55,6 +59,7 @@
   {
     "name": "Фильтр сетчатый",
     "manufacturer": "ABRA",
+    "model": "YF-3016D",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -69,6 +74,7 @@
   {
     "name": "Регулятор давления \"после себя\"",
     "manufacturer": "Теплосила",
+    "model": "RDT-P-2.2-80-63",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -82,6 +88,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -97,6 +104,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -111,6 +119,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "Venturi FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -126,6 +135,7 @@
   {
     "name": "Теплообменник пластинчатый",
     "manufacturer": "Теплосила",
+    "model": "ET-024",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -139,6 +149,7 @@
   {
     "name": "Клапан регулирующий",
     "manufacturer": "Теплосила",
+    "model": "TRV-50-25-101",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -153,6 +164,7 @@
   {
     "name": "Электропривод",
     "manufacturer": "Теплосила",
+    "model": "101",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -163,6 +175,7 @@
   {
     "name": "Регулятор перепада давления",
     "manufacturer": "Теплосила",
+    "model": "RDT-1.1-50-25",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -177,6 +190,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -191,6 +205,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -205,6 +220,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -219,6 +235,7 @@
   {
     "name": "Затвор поворотный дисковый",
     "manufacturer": "ABRA",
+    "model": "BUV-VF",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -233,6 +250,7 @@
   {
     "name": "Гибкая вставка",
     "manufacturer": "ABRA",
+    "model": "EJF16",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -245,6 +263,7 @@
   {
     "name": "Насос циркуляционный сдвоенный",
     "manufacturer": "IMPPUMPS",
+    "model": "CLD 80-260/2/7.5A",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -259,6 +278,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -274,6 +294,7 @@
   {
     "name": "Фильтр сетчатый",
     "manufacturer": "ABRA",
+    "model": "YF-3016D",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -288,6 +309,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 4,
     "unit": "шт",
     "characteristics": {
@@ -303,6 +325,7 @@
   {
     "name": "Датчик погружной",
     "manufacturer": "ОBЕH",
+    "model": "ДТC035",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -314,6 +337,7 @@
   {
     "name": "Реле давления",
     "manufacturer": "Рocмa",
+    "model": "PΔ-2P",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -325,6 +349,7 @@
   {
     "name": "Манометр радиальный",
     "manufacturer": "Метep",
+    "model": "ДМ-1-100P",
     "quantity": 9,
     "unit": "шт",
     "characteristics": {
@@ -337,6 +362,7 @@
   {
     "name": "Датчик давления",
     "manufacturer": "Коммунолец",
+    "model": "CДB-И-1,0",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -349,6 +375,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ITAP",
+    "model": "ITAP",
     "quantity": 12,
     "unit": "шт",
     "characteristics": {
@@ -363,6 +390,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-250-y",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -373,6 +401,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-70-y",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -383,6 +412,7 @@
   {
     "name": "Тройник",
     "manufacturer": null,
+    "model": null,
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -394,6 +424,7 @@
   {
     "name": "Термометр осевой",
     "manufacturer": "Росма",
+    "model": "6T41.211",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -406,7 +437,8 @@
   },
   {
     "name": "Термометр осевой",
-    "manufacturer": "Росма",
+    "manufacturer": "Рoсма",
+    "model": "6T41.211",
     "quantity": 3,
     "unit": "шт",
     "characteristics": {
@@ -420,6 +452,7 @@
   {
     "name": "Предохранительный клапан",
     "manufacturer": "Valtec",
+    "model": "OR1831",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -434,6 +467,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "Venturi FODRV",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -449,6 +483,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -464,6 +499,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -479,6 +515,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -493,6 +530,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -507,6 +545,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -521,6 +560,7 @@
   {
     "name": "Теплообменник пластинчатый",
     "manufacturer": "Теплосила",
+    "model": "ET-015M",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -534,6 +574,7 @@
   {
     "name": "Регулирующий клапан",
     "manufacturer": "Теплосила",
+    "model": "TRV-50-25-101R",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -548,6 +589,7 @@
   {
     "name": "Электропривод",
     "manufacturer": "Теплосила",
+    "model": "101R",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -558,6 +600,7 @@
   {
     "name": "Регулятор перепада давления",
     "manufacturer": "Теплосила",
+    "model": "RDT-1.1-50-25",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -571,6 +614,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -585,6 +629,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -599,6 +644,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "Venturi FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -614,6 +660,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 3,
     "unit": "шт",
     "characteristics": {
@@ -628,6 +675,7 @@
   {
     "name": "Датчик погружной",
     "manufacturer": "ОВЕН",
+    "model": "ДTCО35",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -639,6 +687,7 @@
   {
     "name": "Предохранительный клапан",
     "manufacturer": "Valtec",
+    "model": "OR1831",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -653,6 +702,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -668,6 +718,7 @@
   {
     "name": "Обратный клапан",
     "manufacturer": "ITAP",
+    "model": "EUROPA",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -681,6 +732,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 7,
     "unit": "шт",
     "characteristics": {
@@ -695,6 +747,7 @@
   {
     "name": "Насос циркуляционный",
     "manufacturer": "IMPPUMPS",
+    "model": "SANbasic 11 40-120 F",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -709,6 +762,7 @@
   {
     "name": "Реле давления",
     "manufacturer": "Рocмо",
+    "model": "PΔ-2P",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -720,6 +774,7 @@
   {
     "name": "Фильтр косой",
     "manufacturer": "ITAP",
+    "model": "ITAP",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -733,6 +788,7 @@
   {
     "name": "Фильтр сетчатый",
     "manufacturer": "ABRA",
+    "model": "YF-3016D",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -746,6 +802,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ABRA",
+    "model": "BV-61A",
     "quantity": 3,
     "unit": "шт",
     "characteristics": {
@@ -759,6 +816,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ABRA",
+    "model": "BV-61A",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -772,6 +830,7 @@
   {
     "name": "Расходомер крыльчатый",
     "manufacturer": "Тепловодомер",
+    "model": "BCXH-040-K",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -784,6 +843,7 @@
   {
     "name": "Комплект присоединителей",
     "manufacturer": "Логико",
+    "model": "Присоединители Ду40",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -794,6 +854,7 @@
   {
     "name": "Обратный клапан",
     "manufacturer": "ABRA",
+    "model": "ABRA-D71-H71W",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -807,6 +868,7 @@
   {
     "name": "Манометр радиальный",
     "manufacturer": "Метep",
+    "model": "ДM-1-100P",
     "quantity": 13,
     "unit": "шт",
     "characteristics": {
@@ -819,6 +881,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ITAP",
+    "model": "ITAP",
     "quantity": 14,
     "unit": "шт",
     "characteristics": {
@@ -832,6 +895,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-250-y",
     "quantity": 3,
     "unit": "шт",
     "characteristics": {
@@ -842,6 +906,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-70-y",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -852,6 +917,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-70-YH",
     "quantity": 8,
     "unit": "шт",
     "characteristics": {
@@ -862,6 +928,7 @@
   {
     "name": "Тройник",
     "manufacturer": null,
+    "model": null,
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -873,6 +940,7 @@
   {
     "name": "Термометр осевой",
     "manufacturer": "Росма",
+    "model": "6T41.211",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -885,7 +953,8 @@
   },
   {
     "name": "Термометр осевой",
-    "manufacturer": "Росма",
+    "manufacturer": "Рocма",
+    "model": "6T41.211",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -899,7 +968,8 @@
   },
   {
     "name": "Термометр осевой",
-    "manufacturer": "Росма",
+    "manufacturer": "Рoсма",
+    "model": "6T41.211",
     "quantity": 3,
     "unit": "шт",
     "characteristics": {
@@ -914,6 +984,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -929,6 +1000,7 @@
   {
     "name": "Балансировочный клапан",
     "manufacturer": "Broen",
+    "model": "FODRV",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -944,6 +1016,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ABRA",
+    "model": "BV-61A",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -956,6 +1029,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ABRA",
+    "model": "BV-61A",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -968,6 +1042,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -982,6 +1057,7 @@
   {
     "name": "Фильтр сетчатый косой",
     "manufacturer": "ITAP",
+    "model": "192-040",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -996,6 +1072,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 3,
     "unit": "шт",
     "characteristics": {
@@ -1011,6 +1088,7 @@
   {
     "name": "Обратный клапан",
     "manufacturer": "ITAP",
+    "model": "EUROPA",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1024,6 +1102,7 @@
   {
     "name": "Регулятор давления",
     "manufacturer": "Теплосила",
+    "model": "RDT-P-2.1-20-6,3",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1038,6 +1117,7 @@
   {
     "name": "Расширительный бак",
     "manufacturer": "Flamco",
+    "model": "Flexcon R 600/3,0",
     "quantity": 2,
     "unit": "wт",
     "characteristics": {
@@ -1051,6 +1131,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1066,6 +1147,7 @@
   {
     "name": "Предохранительный клапан",
     "manufacturer": "Valtec",
+    "model": "OR1831",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1079,7 +1161,8 @@
   },
   {
     "name": "Манометр радиальный",
-    "manufacturer": "Метер",
+    "manufacturer": "Метep",
+    "model": "DM-1-100P",
     "quantity": 27,
     "unit": "шт",
     "characteristics": {
@@ -1091,7 +1174,8 @@
   },
   {
     "name": "Манометр радиальный",
-    "manufacturer": "Метер",
+    "manufacturer": "Метep",
+    "model": "ДM-1-100P",
     "quantity": 5,
     "unit": "шт",
     "characteristics": {
@@ -1104,6 +1188,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "ITAP",
+    "model": "ITAP",
     "quantity": 34,
     "unit": "шт",
     "characteristics": {
@@ -1118,6 +1203,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-250-y",
     "quantity": 6,
     "unit": "шт",
     "characteristics": {
@@ -1128,6 +1214,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-70-y",
     "quantity": 24,
     "unit": "шт",
     "characteristics": {
@@ -1138,6 +1225,7 @@
   {
     "name": "Угловое отборное устройство давления",
     "manufacturer": "Россия",
+    "model": "1,6-70-yH",
     "quantity": 4,
     "unit": "шт",
     "characteristics": {
@@ -1148,6 +1236,7 @@
   {
     "name": "Тройник",
     "manufacturer": null,
+    "model": null,
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1157,7 +1246,8 @@
   },
   {
     "name": "Термометр осевой",
-    "manufacturer": "Росма",
+    "manufacturer": "Рocма",
+    "model": "6T41.211",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1171,6 +1261,7 @@
   {
     "name": "Термометр осевой",
     "manufacturer": "Росма",
+    "model": "6T41.211",
     "quantity": 5,
     "unit": "шт",
     "characteristics": {
@@ -1185,6 +1276,7 @@
   {
     "name": "Термометр осевой",
     "manufacturer": "Росмо",
+    "model": "6T41.211",
     "quantity": 7,
     "unit": "шт",
     "characteristics": {
@@ -1199,6 +1291,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -1213,6 +1306,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -1227,6 +1321,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Temper",
+    "model": "Temper",
     "quantity": 10,
     "unit": "шт",
     "characteristics": {
@@ -1241,6 +1336,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 7,
     "unit": "шт",
     "characteristics": {
@@ -1256,6 +1352,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 13,
     "unit": "шт",
     "characteristics": {
@@ -1271,6 +1368,7 @@
   {
     "name": "Шаровой кран",
     "manufacturer": "Itap",
+    "model": "IDEAL",
     "quantity": 10,
     "unit": "шт",
     "characteristics": {
@@ -1286,6 +1384,7 @@
   {
     "name": "Обратный клапан",
     "manufacturer": "ITAP",
+    "model": "EUROPA",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1299,6 +1398,7 @@
   {
     "name": "Щит управления и защиты",
     "manufacturer": "A0«СИНТО»",
+    "model": "щy-1",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1311,6 +1411,7 @@
   {
     "name": "Датчик температуры наружного воздуха",
     "manufacturer": "ОБЕH",
+    "model": "ДTC125Л",
     "quantity": 1,
     "unit": "wт",
     "characteristics": {
@@ -1320,6 +1421,7 @@
   {
     "name": "Поплавковый выключатель",
     "manufacturer": "ОBЕH",
+    "model": "nCу-1/10",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1329,6 +1431,7 @@
   {
     "name": "Термостат регулируемый",
     "manufacturer": "Valtec",
+    "model": "VT.AC614.0",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -1340,6 +1443,7 @@
   {
     "name": "Труба стальная",
     "manufacturer": null,
+    "model": "Труба 150x4,5 ГОСТ 10704-91 B-20 FOCT 10705-80",
     "quantity": 10,
     "unit": "м",
     "characteristics": {
@@ -1350,6 +1454,7 @@
   {
     "name": "Труба стальная",
     "manufacturer": null,
+    "model": "Трубо 125х4,0 ГОСТ 10704-91 B-20 FOCT 10705-80",
     "quantity": 10,
     "unit": "2",
     "characteristics": {
@@ -1360,6 +1465,7 @@
   {
     "name": "Труба стальная",
     "manufacturer": null,
+    "model": "ТрУба 108x4,0 ГОСТ 10704-91 B-20 ГOCТ 10705-80",
     "quantity": 10,
     "unit": "e",
     "characteristics": {
@@ -1370,6 +1476,7 @@
   {
     "name": "Труба стальная",
     "manufacturer": null,
+    "model": "Труба 89x3,5 ГОСт 10704-91 B-20 FOCТ 10705-80",
     "quantity": 25,
     "unit": "e",
     "characteristics": {
@@ -1380,6 +1487,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "ТрУбо 76x3,5 ГОСТ 10704-91 B-20 FOCT 10705-80",
     "quantity": 3,
     "unit": "∑",
     "characteristics": {
@@ -1393,6 +1501,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "Труба 57x3,5 ГОСТ 10704-91 B-20 ГOCT 10705-80",
     "quantity": 3,
     "unit": "2",
     "characteristics": {
@@ -1406,6 +1515,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "Труба 45x3,0 ГОСТ 10704-91 B-20 GOCT 10705-80",
     "quantity": 15,
     "unit": "e",
     "characteristics": {
@@ -1419,6 +1529,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "38×2,5 F0CT 10704-91 Труба B-20 FOCT 10705-80",
     "quantity": 3,
     "unit": "2",
     "characteristics": {
@@ -1432,6 +1543,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "Труба 32×2,5 Г0Cт 10704-91 B-20 GOCT 10705-80",
     "quantity": 10,
     "unit": "г",
     "characteristics": {
@@ -1444,6 +1556,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "25x2,5 F0CT 10704-91 Труба B-20 ГOCT 10705-80",
     "quantity": 3,
     "unit": "∑",
     "characteristics": {
@@ -1456,6 +1569,7 @@
   {
     "name": "Труба стальная электросварная",
     "manufacturer": null,
+    "model": "Труба 18x2,0 ГОСт 10704-91 B-20 GOCT 10705-80",
     "quantity": 3,
     "unit": "м",
     "characteristics": {
@@ -1468,6 +1582,7 @@
   {
     "name": "Труба нержавеющая",
     "manufacturer": null,
+    "model": "Труба ДУ65 - ГОСТ 9941-81",
     "quantity": 10,
     "unit": "2",
     "characteristics": {
@@ -1478,6 +1593,7 @@
   {
     "name": "Труба нержавеющая",
     "manufacturer": null,
+    "model": "Труба Ду50 - ГОСТ 9941-81",
     "quantity": 10,
     "unit": "e",
     "characteristics": {
@@ -1488,6 +1604,7 @@
   {
     "name": "Труба нержавеющая",
     "manufacturer": null,
+    "model": "Трубо Ду40 - ГОСТ 9941-81",
     "quantity": 10,
     "unit": "е",
     "characteristics": {
@@ -1498,6 +1615,7 @@
   {
     "name": "Труба нержавеющая",
     "manufacturer": null,
+    "model": "Трубо Ду25 - ГОСТ 9941-81",
     "quantity": 5,
     "unit": "е",
     "characteristics": {
@@ -1508,6 +1626,7 @@
   {
     "name": "Труба нержавеющая",
     "manufacturer": null,
+    "model": "Труба Ду15 - ГОСТ 9941-81",
     "quantity": 3,
     "unit": "е",
     "characteristics": {
@@ -1518,6 +1637,7 @@
   {
     "name": "Труба водогазопроводная",
     "manufacturer": null,
+    "model": "Труба 40х3,5 ГОСт 3262-75",
     "quantity": 0,
     "unit": "г",
     "characteristics": {
@@ -1527,6 +1647,7 @@
   {
     "name": "Труба водогазопроводная",
     "manufacturer": null,
+    "model": "Труба 25x3,2 ГОСТ 3262-75",
     "quantity": 20,
     "unit": "е",
     "characteristics": {
@@ -1536,6 +1657,7 @@
   {
     "name": "Маты минераловатные",
     "manufacturer": "Rockwool",
+    "model": "Rockwool Lamella Mat",
     "quantity": 40,
     "unit": "m^{f}$",
     "characteristics": {
@@ -1546,6 +1668,7 @@
   {
     "name": "Маты минераловатные",
     "manufacturer": "Rockwool",
+    "model": "Rockwool Lamella Mat",
     "quantity": 20,
     "unit": "$m^{f}$",
     "characteristics": {
@@ -1556,6 +1679,7 @@
   {
     "name": "Лак битумный",
     "manufacturer": null,
+    "model": "ГОСТ 5631-79",
     "quantity": 10,
     "unit": "kг",
     "characteristics": {
@@ -1565,6 +1689,7 @@
   {
     "name": "Грунтовка",
     "manufacturer": null,
+    "model": "ГОСТ 25129-82",
     "quantity": 7,
     "unit": "kγ",
     "characteristics": {
@@ -1574,6 +1699,7 @@
   {
     "name": "Шкаф металлический",
     "manufacturer": "AO \"СИНТO\"",
+    "model": "ЩУиЗ-СиТерМ",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1584,6 +1710,7 @@
   {
     "name": "Уплотнитель кабельный",
     "manufacturer": "ИЭК",
+    "model": "PG",
     "quantity": 19,
     "unit": "шт",
     "characteristics": {}
@@ -1591,6 +1718,7 @@
   {
     "name": "Шина нулевая в корпусе",
     "manufacturer": "ИЭК",
+    "model": "WHК 2x15",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1601,6 +1729,7 @@
   {
     "name": "Клеммный блок стандартный",
     "manufacturer": "Klemsan",
+    "model": "AVK 6",
     "quantity": 5,
     "unit": "шт",
     "characteristics": {}
@@ -1608,6 +1737,7 @@
   {
     "name": "Клемный блок",
     "manufacturer": "Klemsan",
+    "model": "AVK 4",
     "quantity": 12,
     "unit": "шт",
     "characteristics": {
@@ -1617,6 +1747,7 @@
   {
     "name": "Клемный блок",
     "manufacturer": "Klemsan",
+    "model": "AVK 2,5",
     "quantity": 44,
     "unit": "шт",
     "characteristics": {
@@ -1626,6 +1757,7 @@
   {
     "name": "Торцевой фиксатор",
     "manufacturer": null,
+    "model": "BAM",
     "quantity": 12,
     "unit": "шт",
     "characteristics": {}
@@ -1633,6 +1765,7 @@
   {
     "name": "Переключатель кулачковый",
     "manufacturer": "ИЭК",
+    "model": "ПКП63-13/У 63A",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1642,6 +1775,7 @@
   {
     "name": "Автоматический выключатель однополюсный",
     "manufacturer": "Dekraft",
+    "model": "BA103-1P-001A-C",
     "quantity": 5,
     "unit": "шт",
     "characteristics": {
@@ -1653,6 +1787,7 @@
   {
     "name": "Автоматический выключатель трехполюсный",
     "manufacturer": "Dekraft",
+    "model": "BA103-3P-004A-C",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1664,6 +1799,7 @@
   {
     "name": "Автоматический выключатель трехполюсный",
     "manufacturer": "Dekraft",
+    "model": "BA103-3P-032A-C",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1675,6 +1811,7 @@
   {
     "name": "Предохранитель",
     "manufacturer": "Klemsan",
+    "model": "ASK 2S",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1687,6 +1824,7 @@
   {
     "name": "Контактор",
     "manufacturer": "Dekraft",
+    "model": "KM103-025A-220B-11",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -1699,6 +1837,7 @@
   {
     "name": "Контактор",
     "manufacturer": "Dekraft",
+    "model": "KM103-009A-220B-11",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1711,6 +1850,7 @@
   {
     "name": "Реле перегрузки электротепловое",
     "manufacturer": "Dekraft",
+    "model": "PT-03 12-18A",
     "quantity": 2,
     "unit": "шт",
     "characteristics": {
@@ -1720,6 +1860,7 @@
   {
     "name": "Реле перегрузки электротепловое",
     "manufacturer": "Dekraft",
+    "model": "PT-03 1,2-1,8A",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1729,6 +1870,7 @@
   {
     "name": "Термостат",
     "manufacturer": "Finder",
+    "model": "7T.81.0.000.2303",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {}
@@ -1736,6 +1878,7 @@
   {
     "name": "Вентилятор",
     "manufacturer": "Picco",
+    "model": "VFU230-92P",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {}
@@ -1743,6 +1886,7 @@
   {
     "name": "Реле общего назначения с розеткой",
     "manufacturer": "ИЭК",
+    "model": "PЭK78/4(MY4) 3A 220B AC PPM78/4(PYF14A)",
     "quantity": 6,
     "unit": "шт",
     "characteristics": {
@@ -1753,6 +1897,7 @@
   {
     "name": "Индикатор сигнальный жёлтого цвета",
     "manufacturer": "Dekraft",
+    "model": "JK22-ADDS-YEL-LED",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1763,6 +1908,7 @@
   {
     "name": "Индикатор сигнальный",
     "manufacturer": "Dekraft",
+    "model": "JK22-ADDS-RED-LED",
     "quantity": 6,
     "unit": "шт",
     "characteristics": {
@@ -1773,6 +1919,7 @@
   {
     "name": "Наименованиеи техническая характеристика",
     "manufacturer": "Завод- изготовитель",
+    "model": null,
     "quantity": 0,
     "unit": "едu- ница изме- рения",
     "characteristics": {}
@@ -1780,6 +1927,7 @@
   {
     "name": "Блок управления микропроцессорный",
     "manufacturer": "ОВЕН",
+    "model": "TPM32-Щ4.03",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1788,7 +1936,8 @@
   },
   {
     "name": "Преобразователь частоты векторный",
-    "manufacturer": "Omron",
+    "manufacturer": "Oni",
+    "model": "A650-33E075T",
     "quantity": 1,
     "unit": "шт",
     "characteristics": {
@@ -1799,6 +1948,7 @@
   {
     "name": "Провода и кабели",
     "manufacturer": null,
+    "model": null,
     "quantity": null,
     "unit": null,
     "characteristics": {}
@@ -1806,6 +1956,7 @@
   {
     "name": "Кабель контрольный",
     "manufacturer": "000BЛK3»",
+    "model": "ПBСнг(A)-LS 3x0,75",
     "quantity": 90,
     "unit": "мп",
     "characteristics": {
@@ -1817,6 +1968,7 @@
   {
     "name": "Кабель контрольный",
     "manufacturer": "000ВЛK3»",
+    "model": "ПBСнг(A)-LS 4x0,75",
     "quantity": 10,
     "unit": "мп",
     "characteristics": {
@@ -1828,6 +1980,7 @@
   {
     "name": "Кабель контрольный",
     "manufacturer": "000BЛK3»",
+    "model": "ПBСнг(A)-LS 5x0,75",
     "quantity": 10,
     "unit": "мп",
     "characteristics": {
@@ -1839,6 +1992,7 @@
   {
     "name": "Кабель силовой",
     "manufacturer": "000BЛK3»",
+    "model": "BBГн2(A)-LS 4x2,5",
     "quantity": 30,
     "unit": "мп",
     "characteristics": {
@@ -1850,6 +2004,7 @@
   {
     "name": "Кабель контрольный",
     "manufacturer": "СегментЭНЕРГО",
+    "model": "МКЭШBнг(A)-LS 1x2x0,75",
     "quantity": 20,
     "unit": "мп",
     "characteristics": {
@@ -1862,6 +2017,7 @@
   {
     "name": "Кабель",
     "manufacturer": "ОВЕН",
+    "model": null,
     "quantity": 10,
     "unit": "мп",
     "characteristics": {
@@ -1871,6 +2027,7 @@
   {
     "name": "Труба гофрированная",
     "manufacturer": "ИЭК",
+    "model": "TY 2248-002-18461115-2010",
     "quantity": 170,
     "unit": "мп",
     "characteristics": {

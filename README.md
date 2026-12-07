@@ -86,7 +86,7 @@ uv run itp-extract "task-data/ИТП - исходник.pdf" \
 В каталоге `output/`:
 
 - `equipment.json` — полный целевой JSON с трассировкой и review;
-- `equipment_light.json` — облегчённый JSON: название, производитель, количество, единица, характеристики;
+- `equipment_light.json` — облегчённый JSON: название, производитель, модель, количество, единица, характеристики;
 - `equipment_flat.csv` — плоская таблица для проверки;
 - `review.csv` — строки с флагами, требующие внимания;
 - `summary.csv` — сводка по системам и категориям;
@@ -102,5 +102,6 @@ uv run itp-extract "task-data/ИТП - исходник.pdf" \
 - `llm_missing` — LLM не вернула строку;
 - `llm_no_characteristics` — LLM не вернула характеристики;
 - `llm_value_not_found` — LLM вернул число, которого нет в исходнике;
+- `manufacturer_hallucinated` — LLM придумала производителя, использован источник;
 - `missing_position` — позиция не прочитана и группа не определена;
 - `duplicate_position` — повтор позиции на одной странице.

@@ -146,7 +146,27 @@ def build_item(
         ):
             name = category
         model = clean_model(str(llm_item.get("model") or "")) or None
-        manufacturer = clean_text(str(llm_item.get("manufacturer") or "")) or None
+        llm_manufacturer = (
+            clean_text(str(llm_item.get("manufacturer") or "")) or None
+        )
+        source_manufacturer = clean_text(row.supplier) or None
+        source_text = " ".join(
+            [
+                name_raw,
+                clean_model(row.type_model),
+                clean_text(row.supplier),
+                clean_text(row.note),
+            ]
+        ).lower().replace("ё", "е")
+        if (
+            llm_manufacturer
+            and llm_manufacturer.lower().replace("ё", "е") not in source_text
+        ):
+            # Do not trust model-world knowledge: Omron vs Oni is a real case.
+            manufacturer = source_manufacturer
+            flags.append("manufacturer_hallucinated")
+        else:
+            manufacturer = llm_manufacturer or source_manufacturer
         item_type = clean_text(str(llm_item.get("item_type") or "")) or "unknown"
         characteristics = _llm_characteristics(llm_item)
         if not characteristics:

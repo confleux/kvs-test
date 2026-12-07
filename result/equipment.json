@@ -3297,7 +3297,7 @@
       "name": "Термометр осевой",
       "name_raw": "Термометр осевой 0..+120°С, с гильзой L=100 мм, корпус-80 мм, клосс точности 1,5, IР43",
       "model": "6T41.211",
-      "manufacturer": "Росма",
+      "manufacturer": "Рoсма",
       "quantity": 3,
       "unit": "шт",
       "mass_kg": null,
@@ -3384,7 +3384,8 @@
       "review": {
         "status": "review",
         "flags": [
-          "missing_system"
+          "missing_system",
+          "manufacturer_hallucinated"
         ]
       }
     },
@@ -7030,7 +7031,7 @@
       "name": "Термометр осевой",
       "name_raw": "Термометр осевой 0..+120С, с гильзой L=100 мм, корпус-80 мм, клосс точности 1,5, IР43",
       "model": "6T41.211",
-      "manufacturer": "Росма",
+      "manufacturer": "Рocма",
       "quantity": 2,
       "unit": "шт",
       "mass_kg": null,
@@ -7125,7 +7126,8 @@
       "review": {
         "status": "review",
         "flags": [
-          "missing_system"
+          "missing_system",
+          "manufacturer_hallucinated"
         ]
       }
     },
@@ -7141,7 +7143,7 @@
       "name": "Термометр осевой",
       "name_raw": "осевой 0.+120°С, с гильзой L=64 мм, корпус-80 мм, клосс точности 1,5, IР43 Термометр",
       "model": "6T41.211",
-      "manufacturer": "Росма",
+      "manufacturer": "Рoсма",
       "quantity": 3,
       "unit": "шт",
       "mass_kg": null,
@@ -7236,7 +7238,8 @@
       "review": {
         "status": "review",
         "flags": [
-          "missing_system"
+          "missing_system",
+          "manufacturer_hallucinated"
         ]
       }
     },
@@ -8548,7 +8551,7 @@
       "name": "Манометр радиальный",
       "name_raw": "Монометр родиальный C0.10кгс/см2) G1/2, класс точности 1,5 IР43",
       "model": "DM-1-100P",
-      "manufacturer": "Метер",
+      "manufacturer": "Метep",
       "quantity": 27,
       "unit": "шт",
       "mass_kg": 0.2,
@@ -8627,7 +8630,8 @@
       "review": {
         "status": "review",
         "flags": [
-          "missing_system"
+          "missing_system",
+          "manufacturer_hallucinated"
         ]
       }
     },
@@ -8643,7 +8647,7 @@
       "name": "Манометр радиальный",
       "name_raw": "Монометр родиольный (0.16кгс/см2) G1/2, клосс точности 1,5 IР43",
       "model": "ДM-1-100P",
-      "manufacturer": "Метер",
+      "manufacturer": "Метep",
       "quantity": 5,
       "unit": "шт",
       "mass_kg": 0.2,
@@ -8722,7 +8726,8 @@
       "review": {
         "status": "review",
         "flags": [
-          "missing_system"
+          "missing_system",
+          "manufacturer_hallucinated"
         ]
       }
     },
@@ -9159,7 +9164,7 @@
       "name": "Термометр осевой",
       "name_raw": "Термометр осевой 0.…+160°С, с гильзой L=100 мм, корпус-80 мм, клосс точности 1,5, IР43",
       "model": "6T41.211",
-      "manufacturer": "Росма",
+      "manufacturer": "Рocма",
       "quantity": 1,
       "unit": "шт",
       "mass_kg": null,
@@ -9244,8 +9249,10 @@
         }
       },
       "review": {
-        "status": "ok",
-        "flags": []
+        "status": "review",
+        "flags": [
+          "manufacturer_hallucinated"
+        ]
       }
     },
     {
@@ -14099,7 +14106,7 @@
       "name": "Преобразователь частоты векторный",
       "name_raw": "Преобразователь частоты векторный 7,5кВт",
       "model": "A650-33E075T",
-      "manufacturer": "Omron",
+      "manufacturer": "Oni",
       "quantity": 1,
       "unit": "шт",
       "mass_kg": null,
@@ -14160,8 +14167,10 @@
         }
       },
       "review": {
-        "status": "ok",
-        "flags": []
+        "status": "review",
+        "flags": [
+          "manufacturer_hallucinated"
+        ]
       }
     },
     {
